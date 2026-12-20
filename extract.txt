@@ -1,0 +1,13 @@
+1. Open the assigned chart page (do not publish the sign-in link or any email).
+2. The date-range dropdown shows D01–D04, D05–D08 and D09–D12. Visit each range.
+3. In each range, click the four date buttons (e.g. D01, D02, D03, D04).
+   The chart highlights the selected point and shows its exact whole-dollar
+   value as "Dxx · USD <number>" under the buttons.
+4. Read the number for each of the 12 dates (it is rendered in a pixel font,
+   so zoom in or screenshot it). Sanity-check against the y-axis (0k–100k).
+5. Write report.json as:
+   {"assignment":"<ID shown on chart>","values":{"D01":n,...,"D12":n}}
+6. Commit report.json, README.md and extract.txt together in one commit
+   and push to a public GitHub repo.
+7. Submit the URL using the full 40-character commit SHA, e.g.
+   https://github.com/<user>/<repo>/blob/<full-commit-sha>/report.json
